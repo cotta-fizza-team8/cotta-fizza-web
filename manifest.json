@@ -1,0 +1,11 @@
+{
+  "name": "Cotta Pizza",
+  "short_name": "CottaPizza",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14161B",
+  "theme_color": "#FF8C24",
+  "description": "Aplikasi Web Pemesanan dan Kasir Cotta Pizza.",
+  "orientation": "landscape-primary",
+  "prefer_related_applications": false
+}
